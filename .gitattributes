@@ -1,0 +1,3 @@
+Paths/*.txt text eol=lf
+inventories/** text eol=lf
+metadata/*.json text eol=lf

@@ -1,0 +1,15 @@
+/*
+!/.gitattributes
+!/.gitignore
+!/Paths/
+!/inventories/
+!/metadata/
+/Paths/*
+!/Paths/??????.txt
+/metadata/*
+!/metadata/IconRemarks.json
+/inventories/**/*
+!/inventories/**/
+!/inventories/*/*/version.json
+!/inventories/*/*/items.tsv
+!/inventories/*/*/layouts.tsv
